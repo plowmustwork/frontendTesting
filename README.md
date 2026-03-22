@@ -40,3 +40,4 @@ npm run build
 
 Output dans `dist/` — déployable sur Netlify, Vercel, ou Render Static Site.
 # frontendTesting
+# frontendTesting
